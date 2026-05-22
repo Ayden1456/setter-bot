@@ -1,6 +1,6 @@
 ---
 name: fathom
-description: Pull a Fathom sales call transcript and save as formatted markdown. Use when Jason asks to pull, review, or analyze a call.
+description: Pull a Fathom sales call transcript and save as formatted markdown. Use when Ayden asks to pull, review, or analyze a call.
 ---
 
 # Fathom Call Pull
@@ -9,7 +9,7 @@ Pull a sales call transcript from Fathom and save it as formatted markdown.
 
 ## When to Use
 
-Use `/fathom` when Jason asks to pull, review, or analyze a sales call. This skill handles finding the call, pulling the transcript + summary, and saving it locally.
+Use `/fathom` when Ayden asks to pull, review, or analyze a sales call. This skill handles finding the call, pulling the transcript + summary, and saving it locally.
 
 ## Usage
 

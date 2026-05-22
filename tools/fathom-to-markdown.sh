@@ -48,7 +48,7 @@ if [ -z "$MEETING_JSON" ] || [ "$MEETING_JSON" = "null" ]; then
         TITLE="Recording $RECORDING_ID"
         DATE=$(date +%Y-%m-%d)
         DURATION_STR="Unknown"
-        RECORDED_BY="Jason Cooperson"
+        RECORDED_BY="Ayden"
         PARTICIPANTS="Unknown"
         SHARE_URL="N/A"
     else

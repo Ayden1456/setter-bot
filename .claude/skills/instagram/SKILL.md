@@ -24,17 +24,17 @@ Navigate Instagram for prospecting, profile checking, and sending Stage 1 opener
 | DMs Inbox | `https://www.instagram.com/direct/inbox/` |
 | Notifications | Use sidebar — no direct URL |
 | Profile (by handle) | `https://www.instagram.com/{handle}/` |
-| Jason's profile | `https://www.instagram.com/jasoncooperson/` |
+| Ayden's profile | `https://www.instagram.com/creayden/` |
 
 ---
 
 ## Prospecting Workflow (Finding ICP)
 
-The goal is to build a curated list of 20+ qualified prospects from Jason's audience, saved to `prospect-list.md`. Prospecting is FINDING, not messaging.
+The goal is to build a curated list of 20+ qualified prospects from Ayden's audience, saved to `prospect-list.md`. Prospecting is FINDING, not messaging.
 
 ### Best Sources (In Priority Order)
 
-1. **Post comments on business/AI/strategy posts** — People who comment (even keyword triggers) showed intent. The PERSON matters, not what they typed. Check every commenter's profile
+1. **Post comments on fitness posts** — Transformation, training, nutrition, and goal-setting posts get the best ICP commenters. The PERSON matters, not what they typed. Check every commenter's profile
 2. **Notification "Follow Back" buttons** — New followers who aren't following yet = fresh warm leads
 3. **"Suggested for you" sections on profiles** — Instagram clusters similar accounts together. When checking one prospect's profile, note the suggested accounts too — they reveal entire network clusters of ICP
 4. **Reel like aggregates (first named account only)** — Instagram puts the most relevant/followed account first
@@ -47,58 +47,55 @@ The goal is to build a curated list of 20+ qualified prospects from Jason's audi
 
 ### How to Scan Post Comments Efficiently
 
-1. Navigate to Jason's profile: `https://www.instagram.com/jasoncooperson/`
-2. Click on a business-focused post (strategy, AI systems, automation posts get the best ICP commenters — NOT lifestyle/travel posts)
+1. Navigate to Ayden's profile: `https://www.instagram.com/creayden/`
+2. Click on a fitness-focused post (transformations, training tips, nutrition, physique content — NOT random lifestyle/travel posts)
 3. Use `get_page_text` to extract ALL commenter usernames from the post at once — WAY faster than screenshotting
 4. Note all usernames, then batch-check profiles
-5. Check multiple posts — don't stop after one. The strategy post, AI setter post, and automation posts are the richest
+5. Check multiple posts — don't stop after one. Transformation posts, training reels, and nutrition content are the richest
 
 ### How to Check Profiles FAST
 
 **Use `get_page_text` instead of screenshots.** Navigate to `instagram.com/{handle}/`, wait 2s, call `get_page_text`. You get the bio, follower count, name, category, website, and who follows them — all in one call. 3 seconds per profile vs 10+ seconds with screenshots.
 
 **What to look for in the text output:**
-- **Name + title** (CEO, Founder, Coach, etc.)
-- **Follower count** (1K+ with real content = good)
-- **Bio keywords:** agency, coaching, scale, clients, founder, CEO, helping [people] do [thing]
-- **Website link** (has a business)
+- **Name + title** (Coach, Trainer, etc.)
+- **Follower count** (500+ with real content = good)
+- **Bio keywords:** fitness, coach, trainer, transformation, fat loss, muscle, gym, nutrition, physique
+- **Website link** (optional)
 - **"Verified"** in the output = blue check
-- **"Followed by [names]"** = connected to Jason's network
-- **Story highlights** like "Client Wins", "Testimonials", "Results" = has a real offer
-- **"Follow Back" button** = they follow Jason, he doesn't follow back yet
+- **"Followed by [names]"** = connected to Ayden's network
+- **Story highlights** like "Transformations", "Client Wins", "Results", "Training" = fitness-focused
+- **"Follow Back" button** = they follow Ayden, he doesn't follow back yet
 
 **Only screenshot when you need to see the profile picture or content grid** (to verify they're a real person with quality content).
 
 ### ICP Qualification Criteria (Updated)
 
-**TARGET ICP:** Established creator-coaches, agency owners, and service business operators doing $10K-$30K+/mo who are drowning in fulfillment and ops.
+**TARGET ICP:** People interested in physique transformation — fat loss, muscle building, gym-goers, fitness enthusiasts, aspiring coaches who need their own transformation first. US, Europe, Australia.
 
 ### A-Tier Signals (Strong Prospect)
-- Verified account ✅
-- Bio mentions: agency, coaching, consulting, founder, CEO, scale, clients, AI, automation
-- Has "Client Wins" / "Testimonials" / "Results" story highlights
-- Has a website or Calendly link in bio
-- 1K-50K+ followers with real content (not bought)
+- Real profile pic, active account
+- Bio or content shows fitness interest (gym, transformation, training, nutrition goals)
+- Has transformation or progress content on grid
+- Engaged on fitness posts (genuine comment, not just keyword spam)
 - US, Europe, or Australia based
-- Already in Jason's network orbit (followed by mutual connections)
-- Commented genuinely or on a business-focused post
+- Story reply or new follower with fitness-related engagement
 
 ### B-Tier Signals (Worth a Shot)
-- Has a business but small following (<1K)
-- European non-English speaking but in a Western market (French, German, etc.)
-- COO/operator title but new IG presence
-- Real business website but early on content
+- New to fitness but actively posting gym/content
+- Smaller following but real person with clear goals in bio
+- Commented on a fitness reel with intent
 
 ### Hard Skip Signals
 - India, Africa, Southeast Asia, or any third-world country
 - <100 followers with 0 posts (ghost/bot)
 - Private + empty profile
-- Non-English bio with no business signals
+- Non-English bio with no fitness signals
 - Anime/meme/fan page profile pic
-- Pure personal account (selfies, food, travel only, no business)
-- Friends/family of Jason ("Followed by cooperson.json, saracooperson, vndrewfox")
+- Pure personal account (selfies, travel only, zero fitness)
+- Friends/family of Ayden (add handles to user-preferences.md)
 - Service pitchers (video editors, setters looking for work)
-- Under 18 / college students with no real business
+- Under 18 / no budget signals
 
 ### GEO FILTER (HARD RULE)
 **US, Europe, Australia ONLY.** Skip everyone else. No exceptions.
@@ -177,10 +174,10 @@ Use `scroll` action on the conversation list panel. Sorted by most recent activi
 
 ## Story Viewers
 
-- Mostly Jason's friends/peers ("Following" button = likely a friend)
+- Mostly Ayden's friends/peers ("Following" button = likely a friend)
 - Check DM thread before messaging — if there's casual banter/story reactions, this is a **friend**, skip
 - Only message story viewers with NO existing DM thread or only ManyChat auto-DMs
-- "Followed by cooperson.json" = likely personal friend, skip
+- Add personal friends to skip list in `user-preferences.md`
 
 ---
 

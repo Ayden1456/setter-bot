@@ -25,10 +25,10 @@ To find a lead's conversation by name or get their subscriber ID:
 
 ```bash
 # Search by display name
-bash /Users/jasoncooperson/Projects/setter-bot/tools/mc-lookup.sh name "Display Name"
+bash /Users/Ayden/Documents/setter-bot/tools/mc-lookup.sh name "Display Name"
 
 # Get info by subscriber ID
-bash /Users/jasoncooperson/Projects/setter-bot/tools/mc-lookup.sh id 12345678
+bash /Users/Ayden/Documents/setter-bot/tools/mc-lookup.sh id 12345678
 ```
 
 Returns: name, IG handle, subscriber ID, live chat URL, last interaction, email, phone, tags.
@@ -82,7 +82,7 @@ Then click the Send button via `find` tool.
 - **NEVER use `type` action + click Send.** ManyChat's React state won't register typed text. The Send button stays disabled. Messages silently fail.
 - **Always screenshot after sending** to verify the message appeared as a blue bubble.
 - The "Claude is active in this tab group" banner can overlay the Send button. Dismiss it first.
-- **Message direction:** Left-side messages = prospect. Right-side blue bubbles = Jason. NEVER confuse these.
+- **Message direction:** Left-side messages = prospect. Right-side blue bubbles = Ayden. NEVER confuse these.
 
 ## Reading Conversation History
 
